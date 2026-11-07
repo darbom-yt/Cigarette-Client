@@ -1,9 +1,9 @@
- <p align="center">
+<p align="center">
   <img src="./logo.png" alt="Cigarette Client" width="420">
 </p>
 
 <p align="center">
-  <b>A free Minecraft client with 43 modules, 6 categories and a fully customizable HUD.</b>
+  <b>A free Minecraft client with 44 modules, 6 categories and a fully customizable HUD.</b>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 **Cigarette Client** is a free Minecraft client for **Java Edition 1.21.11**. It brings together combat, inventory, movement, render and world modules in one package, alongside a fully customizable HUD.
 
-With **43 modules**, two interface styles, configurable settings and customizable keybinds, Cigarette Client gives you control over how you play and what you see on screen.
+With **44 modules**, two interface styles, configurable settings and customizable keybinds, Cigarette Client gives you control over how you play and what you see on screen.
 
 It's completely free to download and use, with no paywalls. Donations are optional and help cover hosting and development.
 
@@ -39,6 +39,7 @@ It's completely free to download and use, with no paywalls. Donations are option
 | **BowAura** | Automatically shoots with bows and crossbows, predicting arrow drop and target movement. |
 | **AutoPearl** | Throws an ender pearl toward the landing position of an enemy's pearl. |
 | **AutoMove** | Walks or sprints toward the nearest target. |
+| **FakeLag** | Holds your packets and releases them in bursts, so others see you lag and teleport while you move and hit normally. Includes Dynamic and Constant modes, adjustable lag time, flush on attack/hurt and a box showing where the server sees you. |
 | **Reach** | Changes your client-side interaction range. |
 | **HitSelect** | Cancels weak or wasted attacks. |
 | **HitSwap** | Automatically switches to your best sword or axe when attacking. |
@@ -57,7 +58,7 @@ It's completely free to download and use, with no paywalls. Donations are option
 | **InventoryManager** | Automatically discards items on your editable junk list. |
 | **ChestSteal** | Shift-clicks all items out of chests you open. |
 
-### Utility & Movement (11 modules)
+### Utility & Movement (10 modules)
 
 | Module | Description |
 |--------|-------------|
@@ -112,7 +113,7 @@ The HUD has a master **Hud** switch and individually toggleable elements.
 
 Cigarette Client includes two interface styles:
 
-- **Vape (ClickGui):** A classic ClickGUI-style interface for managing modules.
+- **Vape (ClickGui):** A classic ClickGUI-style interface. Each category opens in its own draggable, collapsible window, and you can have as many open as you like.
 - **Window:** A draggable, window-based interface inspired by Corz.
 
 Choose your preferred style in the Settings screen.
@@ -122,10 +123,14 @@ Choose your preferred style in the Settings screen.
 The Settings screen includes:
 
 - **Export Config:** Export your current configuration.
-- **Import Config:** Import a saved configuration.
+- **Import Config:** Import a saved configuration (for example the included `cigaretteclient-legit-preset.json`).
 - **Interface Style:** Switch between Vape and Window interfaces.
 - **Move & Sprint While GUI Is Open:** Continue moving while using the interface.
 - **Edit Thrown Items:** Customize the thrown-items list.
+
+### Presets
+
+`cigaretteclient-legit-preset.json` is a ready-made, conservative preset: tighter ranges, slower and more random delays, and lower aura limits. Import it from **Settings → Import Config**. It only changes module settings (it does not turn modules on or off or change your keybinds). It is a starting point, not a guarantee against any anticheat — test it on servers you own or have permission to use.
 
 ### Keybinds
 
