@@ -1,0 +1,186 @@
+{
+  "KillAura": {
+    "settings": {
+      "Range": {
+        "value": 3.0
+      },
+      "FOV": {
+        "value": 120
+      },
+      "Cooldown ready": {
+        "value": 1.0
+      },
+      "Min delay (ms)": {
+        "value": 80
+      },
+      "Max delay (ms)": {
+        "value": 160
+      },
+      "Through walls": {
+        "value": false
+      },
+      "Priority while moving": {
+        "value": true
+      }
+    }
+  },
+  "AimAssist": {
+    "settings": {
+      "Strength": {
+        "value": 0.2
+      },
+      "Max step (deg)": {
+        "value": 8
+      },
+      "FOV": {
+        "value": 70
+      },
+      "Range": {
+        "value": 4.0
+      },
+      "Strength jitter %": {
+        "value": 30
+      },
+      "Skip tick %": {
+        "value": 15
+      },
+      "Reaction (ticks)": {
+        "value": 3
+      },
+      "Through walls": {
+        "value": false
+      }
+    }
+  },
+  "Aimbot": {
+    "settings": {
+      "Strength": {
+        "value": 0.3
+      },
+      "Max step (deg)": {
+        "value": 12
+      },
+      "FOV": {
+        "value": 90
+      },
+      "Range": {
+        "value": 4.0
+      },
+      "Through walls": {
+        "value": false
+      }
+    }
+  },
+  "AutoClicker": {
+    "settings": {
+      "Min CPS": {
+        "value": 8
+      },
+      "Max CPS": {
+        "value": 11
+      },
+      "Drop click %": {
+        "value": 8
+      },
+      "Only while holding attack": {
+        "value": true
+      }
+    }
+  },
+  "Reach": {
+    "settings": {
+      "Entity reach": {
+        "value": 3.0
+      },
+      "Change block reach": {
+        "value": false
+      }
+    }
+  },
+  "HitSelect": {
+    "settings": {
+      "Min cooldown": {
+        "value": 0.9
+      }
+    }
+  },
+  "Velocity": {
+    "settings": {
+      "Horizontal %": {
+        "value": 80
+      },
+      "Vertical %": {
+        "value": 100
+      },
+      "Chance %": {
+        "value": 70
+      }
+    }
+  },
+  "CrystalAura": {
+    "settings": {
+      "Break delay (ticks)": {
+        "value": 3
+      },
+      "Place delay (ticks)": {
+        "value": 3
+      },
+      "Max crystals at once": {
+        "value": 2
+      },
+      "Max self damage": {
+        "value": 10
+      }
+    }
+  },
+  "AnchorAura": {
+    "settings": {
+      "Delay (ticks)": {
+        "value": 4
+      },
+      "Max anchors at once": {
+        "value": 1
+      },
+      "Max self damage": {
+        "value": 10
+      }
+    }
+  },
+  "BedAura": {
+    "settings": {
+      "Delay (ticks)": {
+        "value": 6
+      },
+      "Max beds at once": {
+        "value": 1
+      }
+    }
+  },
+  "BowAura": {
+    "settings": {
+      "Max miss (blocks)": {
+        "value": 0.8
+      },
+      "Min distance": {
+        "value": 6
+      }
+    }
+  },
+  "AutoPearl": {
+    "settings": {
+      "Cooldown (ticks)": {
+        "value": 24
+      }
+    }
+  },
+  "Scaffold": {
+    "settings": {
+      "Style": {
+        "value": 0
+      },
+      "Delay (ticks)": {
+        "value": 1
+      }
+    }
+  }
+}
